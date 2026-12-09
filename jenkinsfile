@@ -32,3 +32,4 @@ pipeline {
             echo 'FAILURE: Pipeline failed. Check build logs.'
         }
     }
+}
